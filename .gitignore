@@ -1,0 +1,47 @@
+# Node modules
+node_modules/
+*/node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files (VERY IMPORTANT)
+.env
+.env.local
+.env.*.local
+
+# Build folders
+build/
+dist/
+client/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# MySQL dump files (if any)
+*.sql
+
+# Coverage
+coverage/
+
+# Temp files
+tmp/
+temp/
