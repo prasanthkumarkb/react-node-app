@@ -8,6 +8,19 @@
 
 ## Setup
 
+server/.env
+
+PORT=
+DB_HOST=
+DB_USER=
+DB_PASSWORD=
+DB_NAME=
+JWT_SECRET=
+
+client/.env
+
+REACT_APP_API_URL=http://localhost:8080
+
 ### Backend
 
 cd server
